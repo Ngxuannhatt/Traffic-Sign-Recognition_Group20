@@ -55,7 +55,7 @@
 ### PHASE 1: Khởi tạo môi trường, Phân tích bài toán & Xây dựng dữ liệu (EDA)
 **Mục tiêu:** Cài đặt môi trường thống nhất, phân tích đặc điểm ảnh đầu vào, vẽ sơ đồ pipeline tổng thể, kiểm tra & thống kê đầy đủ bộ dữ liệu GTSRB 43 lớp kèm minh chứng hình ảnh `.png`.
 
-#### Nhiệm vụ ... (3 nhiệm vụ)
+#### Nhiệm vụ Xuân Nhật (3 nhiệm vụ)
 - **A1.1** `[Mục 1.1]`: Tạo cấu trúc thư mục chuẩn (`configs/`, `src/`, `notebooks/`, `models/`, `results/`, `app/`, `scripts/`, `tests/`, `report/`) và file `requirements.txt` khớp môi trường thực tế (Python 3.14 + PyTorch, `numpy`, `opencv-python`, `matplotlib`, `scikit-learn`, `scikit-image`, `streamlit`, `tqdm`, `pandas`, `seaborn`, `pytest`).
 - **A1.2** `[Mục 1.1]`: Phân tích bài toán, đặc điểm ảnh đầu vào & **vẽ sơ đồ pipeline tổng thể** (`results/eda/pipeline_overview.png`, 300 DPI) + viết tài liệu `results/eda/input_analysis.md`.  
   *📚 Bám sát Slide:* `lecture01-introduction_buoi1.pdf` (định nghĩa ảnh $f(x,y)$, pixel, Low/Mid/High-level vision, 10 bước xử lý ảnh) & `lecture02-digitalimagefundamentals_buoi2.pdf` (lấy mẫu & lượng tử hóa, độ phân giải không gian $M×N = 32×32$, mức xám 8-bit $L=2^8=256$, ảnh RGB 3 kênh vs Grayscale 1 kênh).  
