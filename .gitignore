@@ -1,0 +1,28 @@
+# Hệ điều hành & IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Dữ liệu lớn (không đẩy lên Git)
+archive.zip
+archive/*.pickle
+
+# Model weights nặng (nếu cần lưu qua Git LFS hoặc Drive)
+models/cnn/*.h5
+models/cnn/*.keras
+models/cnn/*.pth
+models/baseline/*.pkl
