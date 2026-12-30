@@ -6,10 +6,10 @@ Pillow>=10.0.0
 scikit-image>=0.21.0
 scikit-learn>=1.3.0
 
-# Deep Learning (PyTorch or TensorFlow - choose one or keep both)
-tensorflow>=2.15.0
-# torch>=2.1.0
-# torchvision>=0.16.0
+# Deep Learning (môi trường hiện tại Python 3.14 dùng PyTorch)
+torch>=2.1.0
+torchvision>=0.16.0
+# tensorflow>=2.15.0  # Dùng nếu chạy trên Python <= 3.12
 
 # Visualization
 matplotlib>=3.7.0

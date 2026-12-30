@@ -1,0 +1,561 @@
+[
+  {
+    "ClassId": 0,
+    "SignName": "Speed limit (20km/h)",
+    "SignNameVi": "Giới hạn tốc độ (20 km/h)",
+    "Group": "Giới hạn tốc độ",
+    "source_index": 10050,
+    "filename": "class_00.png",
+    "format": "PNG",
+    "size": [
+      32,
+      32
+    ]
+  },
+  {
+    "ClassId": 1,
+    "SignName": "Speed limit (30km/h)",
+    "SignNameVi": "Giới hạn tốc độ (30 km/h)",
+    "Group": "Giới hạn tốc độ",
+    "source_index": 3210,
+    "filename": "class_01.png",
+    "format": "PNG",
+    "size": [
+      32,
+      32
+    ]
+  },
+  {
+    "ClassId": 2,
+    "SignName": "Speed limit (50km/h)",
+    "SignNameVi": "Giới hạn tốc độ (50 km/h)",
+    "Group": "Giới hạn tốc độ",
+    "source_index": 32444,
+    "filename": "class_02.png",
+    "format": "PNG",
+    "size": [
+      32,
+      32
+    ]
+  },
+  {
+    "ClassId": 3,
+    "SignName": "Speed limit (60km/h)",
+    "SignNameVi": "Giới hạn tốc độ (60 km/h)",
+    "Group": "Giới hạn tốc độ",
+    "source_index": 6000,
+    "filename": "class_03.png",
+    "format": "PNG",
+    "size": [
+      32,
+      32
+    ]
+  },
+  {
+    "ClassId": 4,
+    "SignName": "Speed limit (70km/h)",
+    "SignNameVi": "Giới hạn tốc độ (70 km/h)",
+    "Group": "Giới hạn tốc độ",
+    "source_index": 7695,
+    "filename": "class_04.png",
+    "format": "PNG",
+    "size": [
+      32,
+      32
+    ]
+  },
+  {
+    "ClassId": 5,
+    "SignName": "Speed limit (80km/h)",
+    "SignNameVi": "Giới hạn tốc độ (80 km/h)",
+    "Group": "Giới hạn tốc độ",
+    "source_index": 13185,
+    "filename": "class_05.png",
+    "format": "PNG",
+    "size": [
+      32,
+      32
+    ]
+  },
+  {
+    "ClassId": 6,
+    "SignName": "End of speed limit (80km/h)",
+    "SignNameVi": "Hết giới hạn tốc độ (80 km/h)",
+    "Group": "Hết lệnh cấm",
+    "source_index": 21630,
+    "filename": "class_06.png",
+    "format": "PNG",
+    "size": [
+      32,
+      32
+    ]
+  },
+  {
+    "ClassId": 7,
+    "SignName": "Speed limit (100km/h)",
+    "SignNameVi": "Giới hạn tốc độ (100 km/h)",
+    "Group": "Giới hạn tốc độ",
+    "source_index": 24375,
+    "filename": "class_07.png",
+    "format": "PNG",
+    "size": [
+      32,
+      32
+    ]
+  },
+  {
+    "ClassId": 8,
+    "SignName": "Speed limit (120km/h)",
+    "SignNameVi": "Giới hạn tốc độ (120 km/h)",
+    "Group": "Giới hạn tốc độ",
+    "source_index": 16500,
+    "filename": "class_08.png",
+    "format": "PNG",
+    "size": [
+      32,
+      32
+    ]
+  },
+  {
+    "ClassId": 9,
+    "SignName": "No passing",
+    "SignNameVi": "Cấm vượt",
+    "Group": "Biển báo cấm",
+    "source_index": 11700,
+    "filename": "class_09.png",
+    "format": "PNG",
+    "size": [
+      32,
+      32
+    ]
+  },
+  {
+    "ClassId": 10,
+    "SignName": "No passing for vehicles over 3.5 metric tons",
+    "SignNameVi": "Cấm xe trên 3,5 tấn vượt",
+    "Group": "Biển báo cấm",
+    "source_index": 18030,
+    "filename": "class_10.png",
+    "format": "PNG",
+    "size": [
+      32,
+      32
+    ]
+  },
+  {
+    "ClassId": 11,
+    "SignName": "Right-of-way at the next intersection",
+    "SignNameVi": "Giao nhau được ưu tiên ở ngã rẽ kế tiếp",
+    "Group": "Cảnh báo nguy hiểm",
+    "source_index": 9165,
+    "filename": "class_11.png",
+    "format": "PNG",
+    "size": [
+      32,
+      32
+    ]
+  },
+  {
+    "ClassId": 12,
+    "SignName": "Priority road",
+    "SignNameVi": "Đường ưu tiên",
+    "Group": "Biển ưu tiên",
+    "source_index": 28274,
+    "filename": "class_12.png",
+    "format": "PNG",
+    "size": [
+      32,
+      32
+    ]
+  },
+  {
+    "ClassId": 13,
+    "SignName": "Yield",
+    "SignNameVi": "Nhường đường",
+    "Group": "Biển ưu tiên",
+    "source_index": 22770,
+    "filename": "class_13.png",
+    "format": "PNG",
+    "size": [
+      32,
+      32
+    ]
+  },
+  {
+    "ClassId": 14,
+    "SignName": "Stop",
+    "SignNameVi": "Dừng lại (STOP)",
+    "Group": "Biển ưu tiên",
+    "source_index": 29564,
+    "filename": "class_14.png",
+    "format": "PNG",
+    "size": [
+      32,
+      32
+    ]
+  },
+  {
+    "ClassId": 15,
+    "SignName": "No vehicles",
+    "SignNameVi": "Cấm các phương tiện",
+    "Group": "Biển báo cấm",
+    "source_index": 30179,
+    "filename": "class_15.png",
+    "format": "PNG",
+    "size": [
+      32,
+      32
+    ]
+  },
+  {
+    "ClassId": 16,
+    "SignName": "Vehicles over 3.5 metric tons prohibited",
+    "SignNameVi": "Cấm xe trên 3,5 tấn",
+    "Group": "Biển báo cấm",
+    "source_index": 5190,
+    "filename": "class_16.png",
+    "format": "PNG",
+    "size": [
+      32,
+      32
+    ]
+  },
+  {
+    "ClassId": 17,
+    "SignName": "No entry",
+    "SignNameVi": "Cấm đi ngược chiều",
+    "Group": "Biển báo cấm",
+    "source_index": 30944,
+    "filename": "class_17.png",
+    "format": "PNG",
+    "size": [
+      32,
+      32
+    ]
+  },
+  {
+    "ClassId": 18,
+    "SignName": "General caution",
+    "SignNameVi": "Chú ý nguy hiểm chung",
+    "Group": "Cảnh báo nguy hiểm",
+    "source_index": 20910,
+    "filename": "class_18.png",
+    "format": "PNG",
+    "size": [
+      32,
+      32
+    ]
+  },
+  {
+    "ClassId": 19,
+    "SignName": "Dangerous curve to the left",
+    "SignNameVi": "Đường cong nguy hiểm bên trái",
+    "Group": "Cảnh báo nguy hiểm",
+    "source_index": 6720,
+    "filename": "class_19.png",
+    "format": "PNG",
+    "size": [
+      32,
+      32
+    ]
+  },
+  {
+    "ClassId": 20,
+    "SignName": "Dangerous curve to the right",
+    "SignNameVi": "Đường cong nguy hiểm bên phải",
+    "Group": "Cảnh báo nguy hiểm",
+    "source_index": 26100,
+    "filename": "class_20.png",
+    "format": "PNG",
+    "size": [
+      32,
+      32
+    ]
+  },
+  {
+    "ClassId": 21,
+    "SignName": "Double curve",
+    "SignNameVi": "Đường cong kép nguy hiểm",
+    "Group": "Cảnh báo nguy hiểm",
+    "source_index": 25815,
+    "filename": "class_21.png",
+    "format": "PNG",
+    "size": [
+      32,
+      32
+    ]
+  },
+  {
+    "ClassId": 22,
+    "SignName": "Bumpy road",
+    "SignNameVi": "Đường gồ ghề / mấp mô",
+    "Group": "Cảnh báo nguy hiểm",
+    "source_index": 4665,
+    "filename": "class_22.png",
+    "format": "PNG",
+    "size": [
+      32,
+      32
+    ]
+  },
+  {
+    "ClassId": 23,
+    "SignName": "Slippery road",
+    "SignNameVi": "Đường trơn trượt",
+    "Group": "Cảnh báo nguy hiểm",
+    "source_index": 1995,
+    "filename": "class_23.png",
+    "format": "PNG",
+    "size": [
+      32,
+      32
+    ]
+  },
+  {
+    "ClassId": 24,
+    "SignName": "Road narrows on the right",
+    "SignNameVi": "Đường bị thu hẹp bên phải",
+    "Group": "Cảnh báo nguy hiểm",
+    "source_index": 10920,
+    "filename": "class_24.png",
+    "format": "PNG",
+    "size": [
+      32,
+      32
+    ]
+  },
+  {
+    "ClassId": 25,
+    "SignName": "Road work",
+    "SignNameVi": "Công trường đang thi công",
+    "Group": "Cảnh báo nguy hiểm",
+    "source_index": 34124,
+    "filename": "class_25.png",
+    "format": "PNG",
+    "size": [
+      32,
+      32
+    ]
+  },
+  {
+    "ClassId": 26,
+    "SignName": "Traffic signals",
+    "SignNameVi": "Đèn tín hiệu giao thông",
+    "Group": "Cảnh báo nguy hiểm",
+    "source_index": 1500,
+    "filename": "class_26.png",
+    "format": "PNG",
+    "size": [
+      32,
+      32
+    ]
+  },
+  {
+    "ClassId": 27,
+    "SignName": "Pedestrians",
+    "SignNameVi": "Người đi bộ cắt ngang",
+    "Group": "Cảnh báo nguy hiểm",
+    "source_index": 10455,
+    "filename": "class_27.png",
+    "format": "PNG",
+    "size": [
+      32,
+      32
+    ]
+  },
+  {
+    "ClassId": 28,
+    "SignName": "Children crossing",
+    "SignNameVi": "Trẻ em qua đường",
+    "Group": "Cảnh báo nguy hiểm",
+    "source_index": 27089,
+    "filename": "class_28.png",
+    "format": "PNG",
+    "size": [
+      32,
+      32
+    ]
+  },
+  {
+    "ClassId": 29,
+    "SignName": "Bicycles crossing",
+    "SignNameVi": "Xe đạp cắt ngang",
+    "Group": "Cảnh báo nguy hiểm",
+    "source_index": 10680,
+    "filename": "class_29.png",
+    "format": "PNG",
+    "size": [
+      32,
+      32
+    ]
+  },
+  {
+    "ClassId": 30,
+    "SignName": "Beware of ice/snow",
+    "SignNameVi": "Cảnh báo băng/tuyết trơn",
+    "Group": "Cảnh báo nguy hiểm",
+    "source_index": 25215,
+    "filename": "class_30.png",
+    "format": "PNG",
+    "size": [
+      32,
+      32
+    ]
+  },
+  {
+    "ClassId": 31,
+    "SignName": "Wild animals crossing",
+    "SignNameVi": "Động vật hoang dã qua đường",
+    "Group": "Cảnh báo nguy hiểm",
+    "source_index": 555,
+    "filename": "class_31.png",
+    "format": "PNG",
+    "size": [
+      32,
+      32
+    ]
+  },
+  {
+    "ClassId": 32,
+    "SignName": "End of all speed and passing limits",
+    "SignNameVi": "Hết mọi lệnh giới hạn tốc độ & cấm vượt",
+    "Group": "Hết lệnh cấm",
+    "source_index": 10245,
+    "filename": "class_32.png",
+    "format": "PNG",
+    "size": [
+      32,
+      32
+    ]
+  },
+  {
+    "ClassId": 33,
+    "SignName": "Turn right ahead",
+    "SignNameVi": "Bắt buộc rẽ phải phía trước",
+    "Group": "Biển hiệu lệnh",
+    "source_index": 26549,
+    "filename": "class_33.png",
+    "format": "PNG",
+    "size": [
+      32,
+      32
+    ]
+  },
+  {
+    "ClassId": 34,
+    "SignName": "Turn left ahead",
+    "SignNameVi": "Bắt buộc rẽ trái phía trước",
+    "Group": "Biển hiệu lệnh",
+    "source_index": 20190,
+    "filename": "class_34.png",
+    "format": "PNG",
+    "size": [
+      32,
+      32
+    ]
+  },
+  {
+    "ClassId": 35,
+    "SignName": "Ahead only",
+    "SignNameVi": "Chỉ được đi thẳng",
+    "Group": "Biển hiệu lệnh",
+    "source_index": 19470,
+    "filename": "class_35.png",
+    "format": "PNG",
+    "size": [
+      32,
+      32
+    ]
+  },
+  {
+    "ClassId": 36,
+    "SignName": "Go straight or right",
+    "SignNameVi": "Đi thẳng hoặc rẽ phải",
+    "Group": "Biển hiệu lệnh",
+    "source_index": 1065,
+    "filename": "class_36.png",
+    "format": "PNG",
+    "size": [
+      32,
+      32
+    ]
+  },
+  {
+    "ClassId": 37,
+    "SignName": "Go straight or left",
+    "SignNameVi": "Đi thẳng hoặc rẽ trái",
+    "Group": "Biển hiệu lệnh",
+    "source_index": 4920,
+    "filename": "class_37.png",
+    "format": "PNG",
+    "size": [
+      32,
+      32
+    ]
+  },
+  {
+    "ClassId": 38,
+    "SignName": "Keep right",
+    "SignNameVi": "Đi về phía bên phải",
+    "Group": "Biển hiệu lệnh",
+    "source_index": 14940,
+    "filename": "class_38.png",
+    "format": "PNG",
+    "size": [
+      32,
+      32
+    ]
+  },
+  {
+    "ClassId": 39,
+    "SignName": "Keep left",
+    "SignNameVi": "Đi về phía bên trái",
+    "Group": "Biển hiệu lệnh",
+    "source_index": 25545,
+    "filename": "class_39.png",
+    "format": "PNG",
+    "size": [
+      32,
+      32
+    ]
+  },
+  {
+    "ClassId": 40,
+    "SignName": "Roundabout mandatory",
+    "SignNameVi": "Bùng binh / vòng xuyến bắt buộc",
+    "Group": "Biển hiệu lệnh",
+    "source_index": 4350,
+    "filename": "class_40.png",
+    "format": "PNG",
+    "size": [
+      32,
+      32
+    ]
+  },
+  {
+    "ClassId": 41,
+    "SignName": "End of no passing",
+    "SignNameVi": "Hết lệnh cấm vượt",
+    "Group": "Hết lệnh cấm",
+    "source_index": 105,
+    "filename": "class_41.png",
+    "format": "PNG",
+    "size": [
+      32,
+      32
+    ]
+  },
+  {
+    "ClassId": 42,
+    "SignName": "End of no passing by vehicles over 3.5 metric tons",
+    "SignNameVi": "Hết lệnh cấm xe trên 3,5 tấn vượt",
+    "Group": "Hết lệnh cấm",
+    "source_index": 9855,
+    "filename": "class_42.png",
+    "format": "PNG",
+    "size": [
+      32,
+      32
+    ]
+  }
+]

@@ -1,0 +1,150 @@
+{
+  "dataset": "GTSRB (Kaggle preprocessed pickle; gốc ảnh .ppm)",
+  "num_classes": 43,
+  "exported_sample_pngs": 43,
+  "split_ratios": {
+    "total": 51839,
+    "train_pct": 67.13,
+    "valid_pct": 8.51,
+    "test_pct": 24.36
+  },
+  "summaries": {
+    "train": {
+      "split": "train",
+      "num_samples": 34799,
+      "image_shape": [
+        32,
+        32,
+        3
+      ],
+      "tensor_shape": [
+        34799,
+        32,
+        32,
+        3
+      ],
+      "image_dtype": "uint8",
+      "label_dtype": "uint8",
+      "bit_depth": 8,
+      "intensity_levels": 256,
+      "pixel_min": 0.0,
+      "pixel_max": 255.0,
+      "pixel_mean": 82.6776,
+      "pixel_std": 67.8509,
+      "num_unique_classes": 43,
+      "label_min": 0,
+      "label_max": 42,
+      "original_width_min": 25,
+      "original_width_max": 243,
+      "original_width_median": 43.0,
+      "original_height_min": 25,
+      "original_height_max": 225,
+      "original_height_median": 43.0,
+      "bbox_width_min": 15,
+      "bbox_width_max": 203,
+      "bbox_height_min": 15,
+      "bbox_height_max": 185
+    },
+    "valid": {
+      "split": "valid",
+      "num_samples": 4410,
+      "image_shape": [
+        32,
+        32,
+        3
+      ],
+      "tensor_shape": [
+        4410,
+        32,
+        32,
+        3
+      ],
+      "image_dtype": "uint8",
+      "label_dtype": "uint8",
+      "bit_depth": 8,
+      "intensity_levels": 256,
+      "pixel_min": 0.0,
+      "pixel_max": 255.0,
+      "pixel_mean": 83.5564,
+      "pixel_std": 69.8877,
+      "num_unique_classes": 43,
+      "label_min": 0,
+      "label_max": 42,
+      "original_width_min": 25,
+      "original_width_max": 218,
+      "original_width_median": 43.0,
+      "original_height_min": 25,
+      "original_height_max": 201,
+      "original_height_median": 43.0,
+      "bbox_width_min": 15,
+      "bbox_width_max": 181,
+      "bbox_height_min": 15,
+      "bbox_height_max": 167
+    },
+    "test": {
+      "split": "test",
+      "num_samples": 12630,
+      "image_shape": [
+        32,
+        32,
+        3
+      ],
+      "tensor_shape": [
+        12630,
+        32,
+        32,
+        3
+      ],
+      "image_dtype": "uint8",
+      "label_dtype": "uint8",
+      "bit_depth": 8,
+      "intensity_levels": 256,
+      "pixel_min": 0.0,
+      "pixel_max": 255.0,
+      "pixel_mean": 82.1485,
+      "pixel_std": 68.7441,
+      "num_unique_classes": 43,
+      "label_min": 0,
+      "label_max": 42,
+      "original_width_min": 2,
+      "original_width_max": 253,
+      "original_width_median": 43.0,
+      "original_height_min": 25,
+      "original_height_max": 232,
+      "original_height_median": 43.0,
+      "bbox_width_min": 15,
+      "bbox_width_max": 222,
+      "bbox_height_min": 15,
+      "bbox_height_max": 193
+    }
+  },
+  "validations": {
+    "train": {
+      "is_valid": true,
+      "image_nan_count": 0,
+      "image_inf_count": 0,
+      "label_nan_count": 0,
+      "label_inf_count": 0,
+      "out_of_range_labels": 0,
+      "missing_classes": []
+    },
+    "valid": {
+      "is_valid": true,
+      "image_nan_count": 0,
+      "image_inf_count": 0,
+      "label_nan_count": 0,
+      "label_inf_count": 0,
+      "out_of_range_labels": 0,
+      "missing_classes": []
+    },
+    "test": {
+      "is_valid": true,
+      "image_nan_count": 0,
+      "image_inf_count": 0,
+      "label_nan_count": 0,
+      "label_inf_count": 0,
+      "out_of_range_labels": 0,
+      "missing_classes": []
+    }
+  }
+}

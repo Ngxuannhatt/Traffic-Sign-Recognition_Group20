@@ -1,0 +1,44 @@
+ClassId,SignName,SignNameVi,Group,TrainCount,TrainPct,ValidCount,ValidPct,TestCount,TestPct,TotalCount,TotalPct
+0,Speed limit (20km/h),Giới hạn tốc độ (20 km/h),Giới hạn tốc độ,180,0.5173,30,0.6803,60,0.4751,270,0.5208
+1,Speed limit (30km/h),Giới hạn tốc độ (30 km/h),Giới hạn tốc độ,1980,5.6898,240,5.4422,720,5.7007,2940,5.6714
+2,Speed limit (50km/h),Giới hạn tốc độ (50 km/h),Giới hạn tốc độ,2010,5.776,240,5.4422,750,5.9382,3000,5.7871
+3,Speed limit (60km/h),Giới hạn tốc độ (60 km/h),Giới hạn tốc độ,1260,3.6208,150,3.4014,450,3.5629,1860,3.588
+4,Speed limit (70km/h),Giới hạn tốc độ (70 km/h),Giới hạn tốc độ,1770,5.0864,210,4.7619,660,5.2257,2640,5.0927
+5,Speed limit (80km/h),Giới hạn tốc độ (80 km/h),Giới hạn tốc độ,1650,4.7415,210,4.7619,630,4.9881,2490,4.8033
+6,End of speed limit (80km/h),Hết giới hạn tốc độ (80 km/h),Hết lệnh cấm,360,1.0345,60,1.3605,150,1.1876,570,1.0996
+7,Speed limit (100km/h),Giới hạn tốc độ (100 km/h),Giới hạn tốc độ,1290,3.707,150,3.4014,450,3.5629,1890,3.6459
+8,Speed limit (120km/h),Giới hạn tốc độ (120 km/h),Giới hạn tốc độ,1260,3.6208,150,3.4014,450,3.5629,1860,3.588
+9,No passing,Cấm vượt,Biển báo cấm,1320,3.7932,150,3.4014,480,3.8005,1950,3.7616
+10,No passing for vehicles over 3.5 metric tons,"Cấm xe trên 3,5 tấn vượt",Biển báo cấm,1800,5.1726,210,4.7619,660,5.2257,2670,5.1506
+11,Right-of-way at the next intersection,Giao nhau được ưu tiên ở ngã rẽ kế tiếp,Cảnh báo nguy hiểm,1170,3.3622,150,3.4014,420,3.3254,1740,3.3565
+12,Priority road,Đường ưu tiên,Biển ưu tiên,1890,5.4312,210,4.7619,690,5.4632,2790,5.382
+13,Yield,Nhường đường,Biển ưu tiên,1920,5.5174,240,5.4422,720,5.7007,2880,5.5557
+14,Stop,Dừng lại (STOP),Biển ưu tiên,690,1.9828,90,2.0408,270,2.1378,1050,2.0255
+15,No vehicles,Cấm các phương tiện,Biển báo cấm,540,1.5518,90,2.0408,210,1.6627,840,1.6204
+16,Vehicles over 3.5 metric tons prohibited,"Cấm xe trên 3,5 tấn",Biển báo cấm,360,1.0345,60,1.3605,150,1.1876,570,1.0996
+17,No entry,Cấm đi ngược chiều,Biển báo cấm,990,2.8449,120,2.7211,360,2.8504,1470,2.8357
+18,General caution,Chú ý nguy hiểm chung,Cảnh báo nguy hiểm,1080,3.1035,120,2.7211,390,3.0879,1590,3.0672
+19,Dangerous curve to the left,Đường cong nguy hiểm bên trái,Cảnh báo nguy hiểm,180,0.5173,30,0.6803,60,0.4751,270,0.5208
+20,Dangerous curve to the right,Đường cong nguy hiểm bên phải,Cảnh báo nguy hiểm,300,0.8621,60,1.3605,90,0.7126,450,0.8681
+21,Double curve,Đường cong kép nguy hiểm,Cảnh báo nguy hiểm,270,0.7759,60,1.3605,90,0.7126,420,0.8102
+22,Bumpy road,Đường gồ ghề / mấp mô,Cảnh báo nguy hiểm,330,0.9483,60,1.3605,120,0.9501,510,0.9838
+23,Slippery road,Đường trơn trượt,Cảnh báo nguy hiểm,450,1.2931,60,1.3605,150,1.1876,660,1.2732
+24,Road narrows on the right,Đường bị thu hẹp bên phải,Cảnh báo nguy hiểm,240,0.6897,30,0.6803,90,0.7126,360,0.6945
+25,Road work,Công trường đang thi công,Cảnh báo nguy hiểm,1350,3.8794,150,3.4014,480,3.8005,1980,3.8195
+26,Traffic signals,Đèn tín hiệu giao thông,Cảnh báo nguy hiểm,540,1.5518,60,1.3605,180,1.4252,780,1.5047
+27,Pedestrians,Người đi bộ cắt ngang,Cảnh báo nguy hiểm,210,0.6035,30,0.6803,60,0.4751,300,0.5787
+28,Children crossing,Trẻ em qua đường,Cảnh báo nguy hiểm,480,1.3793,60,1.3605,150,1.1876,690,1.331
+29,Bicycles crossing,Xe đạp cắt ngang,Cảnh báo nguy hiểm,240,0.6897,30,0.6803,90,0.7126,360,0.6945
+30,Beware of ice/snow,Cảnh báo băng/tuyết trơn,Cảnh báo nguy hiểm,390,1.1207,60,1.3605,150,1.1876,600,1.1574
+31,Wild animals crossing,Động vật hoang dã qua đường,Cảnh báo nguy hiểm,690,1.9828,90,2.0408,270,2.1378,1050,2.0255
+32,End of all speed and passing limits,Hết mọi lệnh giới hạn tốc độ & cấm vượt,Hết lệnh cấm,210,0.6035,30,0.6803,60,0.4751,300,0.5787
+33,Turn right ahead,Bắt buộc rẽ phải phía trước,Biển hiệu lệnh,599,1.7213,90,2.0408,210,1.6627,899,1.7342
+34,Turn left ahead,Bắt buộc rẽ trái phía trước,Biển hiệu lệnh,360,1.0345,60,1.3605,120,0.9501,540,1.0417
+35,Ahead only,Chỉ được đi thẳng,Biển hiệu lệnh,1080,3.1035,120,2.7211,390,3.0879,1590,3.0672
+36,Go straight or right,Đi thẳng hoặc rẽ phải,Biển hiệu lệnh,330,0.9483,60,1.3605,120,0.9501,510,0.9838
+37,Go straight or left,Đi thẳng hoặc rẽ trái,Biển hiệu lệnh,180,0.5173,30,0.6803,60,0.4751,270,0.5208
+38,Keep right,Đi về phía bên phải,Biển hiệu lệnh,1860,5.345,210,4.7619,690,5.4632,2760,5.3242
+39,Keep left,Đi về phía bên trái,Biển hiệu lệnh,270,0.7759,30,0.6803,90,0.7126,390,0.7523
+40,Roundabout mandatory,Bùng binh / vòng xuyến bắt buộc,Biển hiệu lệnh,300,0.8621,60,1.3605,90,0.7126,450,0.8681
+41,End of no passing,Hết lệnh cấm vượt,Hết lệnh cấm,210,0.6035,30,0.6803,60,0.4751,300,0.5787
+42,End of no passing by vehicles over 3.5 metric tons,"Hết lệnh cấm xe trên 3,5 tấn vượt",Hết lệnh cấm,210,0.6035,30,0.6803,90,0.7126,330,0.6366
