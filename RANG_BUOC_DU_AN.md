@@ -18,7 +18,7 @@
   - **Số lớp & ý nghĩa của TỪNG lớp:** Bảng đầy đủ **43 lớp (`0`–`42`)** có cả tên tiếng Anh, ý nghĩa tiếng Việt và nhóm biển báo.
   - **Tỷ lệ chia Train – Validation – Test:** Chính xác số mẫu và `%` (`34,799 / 4,410 / 12,630`, tương ứng `67.13% / 8.51% / 24.36%`, tổng `51,839`).
   - **Minh chứng hình ảnh:** Phải có hình ảnh mẫu thật từ dataset (ảnh đại diện + lưới 43 lớp).
-- [ ] **Tiền xử lý cơ bản:** Resize, Normalize, Augmentation (phải giải thích lý do **chỉ** chọn phép biến đổi bảo toàn nhãn).
+- [ ] **Tiền xử lý cơ bản** gồm Resize và Normalize. Nếu dùng Augmentation, áp dụng trên Train và chọn phép biến đổi giữ nhãn.
 
 ### 1.2. Ràng buộc về Mô hình & Thuật toán Xử lý ảnh (Yêu cầu 2)
 - [ ] Có **ít nhất 1 pipeline hoàn chỉnh** và **ít nhất 1 thuật toán/mô hình chính** (dự án có 2 nhánh song song: *Classical DIP + ML Baseline* và *Deep Learning CNN*).
@@ -30,13 +30,13 @@
   - Phân chia `Train / Validation / Test` rõ ràng.
   - **Biểu đồ Loss và Accuracy** theo từng epoch (Learning Curve).
   - Ghi đầy đủ siêu tham số: **Epoch, Batch size, Optimizer, Learning rate** (cùng Dropout, callbacks).
-- [ ] **Bám sát kiến thức slide bài giảng:** Ưu tiên cài đặt, giải thích công thức toán và sử dụng đúng các hàm OpenCV mà giảng viên đã dạy (xem Bảng mục 3 bên dưới).
+- [ ] **Bám sát kiến thức slide** bằng công thức, nguyên lý và tham số của kỹ thuật đã chọn, có nêu phần vận dụng mở rộng.
 
 ### 1.3. Ràng buộc về Báo cáo Khoa học (Yêu cầu 3)
 - [ ] **Độ dài tối thiểu:** **≥ 40 trang (KHÔNG tính phụ lục)**.
-- [ ] **Đúng cấu trúc bắt buộc 8 phần:**
+- [ ] **Nộp báo cáo Word** theo hướng dẫn chấm và trình bày đủ 8 phần trong PDF.
   1. Giới thiệu đề tài
-  2. Tổng quan lý thuyết xử lý ảnh *(bám sát 8 file slide bài giảng)*
+  2. Tổng quan lý thuyết xử lý ảnh, dẫn slide theo kỹ thuật thực dùng
   3. Mô tả bài toán & dataset *(đủ 43 lớp + ảnh minh họa)*
   4. Phương pháp đề xuất / mô hình
   5. Thí nghiệm – kết quả – so sánh
@@ -49,21 +49,21 @@
 
 ### 1.4. Ràng buộc về Ứng dụng Demo (Yêu cầu 4 & Phiếu điểm Mục 1.5)
 - [ ] **Chạy trực tiếp được khi bảo vệ** bằng 1 câu lệnh (dự án dùng **Streamlit** — `streamlit run app/app.py`).
-- [ ] **Đầu vào:** Hỗ trợ chọn **ảnh từ máy**, **video**, hoặc **camera (webcam)**.
+- [ ] **Đầu vào** ưu tiên ảnh biển báo tải từ máy. Camera và video có thể bổ sung khi luồng ảnh ổn định.
 - [ ] **Xử lý:** Chạy **toàn bộ pipeline** đã xây dựng (không bỏ bước tiền xử lý).
-- [ ] **Đầu ra:** Hiển thị ảnh kết quả, **label dự đoán + score (Top-3 xác suất)**, **tốc độ (ms/FPS)** và **các ảnh trung gian của từng bước xử lý**.
+- [ ] **Đầu ra** gồm ảnh kết quả, nhãn và score dự đoán, kèm ảnh trung gian từng bước. Top-3 và phép đo tốc độ có thể bổ sung theo nhu cầu demo.
 
 ### 1.5. Ràng buộc về Đánh giá Kết quả (Yêu cầu 5 & Phiếu điểm Mục 2.2–2.5)
-- [ ] Bắt buộc đủ chỉ số phân loại: **`Accuracy`**, **`Precision`**, **`Recall`**, **`F1-score`** + **tốc độ (`ms/ảnh`, `FPS`)**.
+- [ ] Báo **Accuracy, Precision, Recall, F1-score** cho bài toán phân loại. Nếu so tốc độ, ghi rõ phạm vi đo và môi trường.
 - [ ] Bắt buộc có **2 bảng so sánh**:
-  1. **So sánh giữa các mô hình** (vd: `HOG + SVM` / `RF` vs `CNNBaseline` vs `TrafficSignCNN`).
-  2. **So sánh giữa các kỹ thuật preprocessing** (vd: `data0` vs `data3` vs `data6` vs `data8`, hoặc `Global HistEq` vs `CLAHE` vs `Gamma` / `Homomorphic`).
+  1. **So sánh giữa các mô hình** gồm HOG–SVM, HOG + HSV–SVM và CNN trên cùng Test.
+  2. **So sánh tiền xử lý** gồm ảnh xám cơ sở, cân bằng histogram toàn cục và CLAHE trên cùng CNN cơ sở.
 - [ ] Minh họa kết quả bằng hình ảnh: **Ảnh gốc đầu vào → Ảnh sau xử lý → Ảnh dự đoán của mô hình** (cả trường hợp **đúng** và **sai**).
 - [ ] Phân tích sâu: **Vì sao mô hình tốt/xấu**, **lỗi thường gặp** (Confusion Matrix `43×43`), **điều kiện hạn chế của dataset**, **hướng cải thiện**.
-- [ ] Đánh giá **độ bền vững (robustness)** dưới điều kiện khác (ánh sáng, nhiễu, mờ, góc chụp, độ phân giải), bộ ảnh thực tế ngoài GTSRB và thí nghiệm **ablation**.
+- [ ] Đánh giá **độ bền vững hoặc ablation** theo phiếu chấm Mục 2.5. Kế hoạch chọn ảnh sạch và một số mức nhiễu, mờ, thiếu sáng có kiểm soát.
 
 ### 1.6. Ràng buộc về Tổ chức Nhóm & Mã nguồn
-- [ ] Theo `Phieu_diem_Xu_ly_anh_cuoi_ky.xlsx`, mỗi mục **`1.1`–`3.5`** chỉ giao cho **đúng 1 sinh viên** chịu trách nhiệm thực hiện & trình bày vấn đáp (cân bằng **165đ / 165đ**, cả 3 mục lớn mỗi người ≥ 45đ thang để tối ưu trần 40đ/mục).
+- [ ] Theo `Phieu_diem_Xu_ly_anh_cuoi_ky.xlsx`, mỗi nội dung **`1.1`–`3.5`** giao cho đúng **1 sinh viên** thực hiện và quay video vấn đáp, kèm link. Chia **165 điểm thang mỗi người** là phương án phân công của nhóm.
 - [ ] Giữ nguyên kiến trúc **mỗi lớp (class) 1 module riêng** trong `src/`, `app/`, `configs/`.
 
 ---
@@ -93,7 +93,7 @@
 | **`xu-ly-anh_lecture01-introduction_buoi1.pdf`** | Định nghĩa ảnh số $f(x,y)$, pixel, loại ảnh (Grayscale 1ch, RGB 3ch, RGBA 4ch); chuỗi Low-level → Mid-level → High-level vision; 10 bước xử lý ảnh cơ bản. | **A1.2** (`input_analysis.md`, `pipeline_overview.png`), **B7.1** (Chương 1 & 2 báo cáo). |
 | **`xu-ly-anh_lecture02-digitalimagefundamentals_buoi2.pdf`** | Lấy mẫu & lượng tử hóa; độ phân giải không gian $M \times N$ & mức xám $L=2^k$ (8-bit: 256 mức); quan hệ lân cận $N_4, N_D, N_8$, tính liên thông 4/8, khoảng cách $D_e, D_4, D_8$. | **A1.2**, **A1.3** (`DatasetInspector`, mô tả ảnh `32×32`, `uint8`), **B7.1** (Chương 2 & 3). |
 | **`gioi_thieu_opencv.pdf`** | Đọc/ghi ảnh (`cv2.imread`), chuyển màu (`cv2.cvtColor(BGR2GRAY)`), phân ngưỡng (`cv2.threshold`), **làm trơn lọc nhiễu** (`cv2.blur`, `cv2.GaussianBlur`, `cv2.medianBlur`), **tách biên** (`cv2.Canny`), cắt ảnh & `cv2.resize`. | **A2.1**, **A2.2** (`GrayscaleConverter`, `NoiseFilter`, `PreprocessingPipeline`), **B6.1** (Demo UI). |
-| **`xu-ly-anh_lecture03-filteringinspatialdomain.pdf`** *(76 trang)* | Biến đổi cường độ: Negative (`cv2.subtract`), Log (`cv2.log` + `convertScaleAbs`), **Power-law / Gamma** (`cv2.pow`, vd $\gamma=0.5$ cho ảnh tối), **Contrast Stretching / LUT** (`cv2.LUT`).<br>Xử lý Histogram: `cv2.calcHist`, **Global Histogram Equalization** (`cv2.equalizeHist`), Histogram Specification, **Local Histogram Processing / CLAHE** (`cv2.createCLAHE(clipLimit=3.0, tileGridSize=(8,8)).apply()`), **`cv2.normalize`** (MIN/MAX). | **A2.1**, **A2.2** (`ContrastEnhancer`, `ImageNormalizer`), **A3.1–A3.2** (so sánh `data0`–`data8` & Global vs Local/CLAHE), **A4.1** (tinh chỉnh `clipLimit`, `tileGridSize` cho ảnh `32×32`, thử Gamma cho ảnh tối), **A5.2** (ablation & ảnh thiếu sáng). |
+| **`xu-ly-anh_lecture03-filteringinspatialdomain.pdf`** | Gamma, biến đổi tuyến tính từng phần, cân bằng histogram toàn cục và xử lý histogram cục bộ. | **A2.1, A3.1–A3.2** minh họa và so sánh histogram toàn cục với **CLAHE** như ứng dụng mở rộng. Trang 25–28, 41–62 và 73–75. |
 | **`xu-ly-anh_lecture04-filteringinfrequencydomain_tuan03.pdf`** *(90 trang)* | Biến đổi Fourier 2D (DFT/FFT, FFT shift, zero-padding tránh wrap-around); lọc thông thấp **ILPF / BLPF / GLPF** (làm mịn); lọc thông cao **IHPF / BHPF / GHPF** & **Laplacian miền tần số** (làm nét); Unsharp masking / Highboost; **Homomorphic filtering** (tách chiếu sáng & phản xạ). | **A4.1** *(tùy chọn nâng cao/so sánh)*: thử nghiệm **GLPF/GHPF** hoặc **Homomorphic filtering** cho ảnh tối/ngược sáng; **A5.1** (tạo ảnh mờ/nhiễu) & **B7.1/A7.1** (Chương 2 lý thuyết lọc miền tần số). |
 | **`xu-ly-anh_hinhthai_tuan05_buoi1.pdf`** *(83 trang)* | Lý thuyết tập hợp, phép toán logic nhị phân; phần tử cấu trúc (`cv2.getStructuringElement`); **Erosion** (`cv2.erode`), **Dilation** (`cv2.dilate`), **Opening** (`MORPH_OPEN` — khử nhiễu trắng), **Closing** (`MORPH_CLOSE` — lấp lỗ nhỏ), **`cv2.findContours`**, `cv2.floodFill`. | **B6.1** *(tùy chọn mở rộng)*: làm sạch mask màu HSV bằng Opening/Closing & tìm bounding box biển báo bằng `cv2.findContours` trên ảnh/video toàn cảnh; **A7.1/B7.1** (Chương 2 lý thuyết). |
 | **`xu-ly-anh_phanvung_anh.pdf`** *(58 trang)* | Phân vùng theo biên: **Sobel** (`cv2.Sobel`), Prewitt, Roberts, **Laplacian** (`cv2.Laplacian`), **Canny** (`cv2.Canny`), **Morphological Gradient**.<br>Phân vùng theo ngưỡng: **Otsu** (`THRESH_BINARY + THRESH_OTSU`), **IsoData / Ridler-Calvard** (tự cài đặt), Background Symmetry, Triangle.<br>Phân vùng theo miền: K-means, Mean-Shift, Region Growing, Split & Merge. | **B2.1/B2.2** (minh họa biên Sobel/Canny), **B6.1** *(tùy chọn mở rộng)*: tách vùng biển báo trên ảnh thực tế/video bằng ngưỡng HSV + Morphology + Contours/Otsu; **A7.1/B7.1** (Chương 2 lý thuyết). |
@@ -105,7 +105,7 @@
 
 - [ ] Đã có ảnh minh họa thật từ dataset (`.png`) + bảng đủ **43 lớp** kèm nghĩa tiếng Việt.
 - [ ] Code không chứa phép lật ngang/dọc ảnh; không rò rỉ dữ liệu sang Valid/Test.
-- [ ] Đã lưu đầy đủ biểu đồ Loss/Accuracy, Confusion Matrix `43×43`, `Accuracy/Precision/Recall/F1/FPS`, bảng so sánh **các mô hình**, bảng so sánh **các kỹ thuật preprocessing** và kiểm thử **robustness/ablation**.
-- [ ] Demo `streamlit run app/app.py` chạy trực tiếp ổn định (ảnh + video + camera + ảnh trung gian + Top-3 score).
+- [ ] Có đường học Loss/Accuracy, chỉ số phân loại, Confusion Matrix, hai bảng so sánh mô hình và tiền xử lý, cùng minh chứng độ bền hoặc ablation.
+- [ ] Demo `streamlit run app/app.py` nạp được ảnh và hiển thị nhãn, score, ảnh trung gian.
 - [ ] Báo cáo đủ **≥ 40 trang** (chưa tính phụ lục), đúng **8 phần bắt buộc**, có **pseudo-code**, **hình ảnh minh họa có đánh số/chú thích**, và **TLTK chuẩn IEEE**.
-- [ ] Cả 2 thành viên đã quay/chuẩn bị vấn đáp đúng **độc lập các mục của mình** (`A`: `1.1, 1.2, 1.4, 2.1, 2.5, 3.2, 3.4, 3.5`; `B`: `1.3, 1.5, 2.2, 2.3, 2.4, 3.1, 3.3`).
+- [ ] Cả hai thành viên đã quay video vấn đáp riêng cho các nội dung được giao và có link để điền phiếu. Xem [phân công](worklog.md) và [đối chiếu công thức](DOI_CHIEU_DO_AN.md#4-phân-công-và-kiểm-tra-công-thức-phiếu-điểm).
